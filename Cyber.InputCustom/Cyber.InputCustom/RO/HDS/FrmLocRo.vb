@@ -460,10 +460,6 @@
         TxtLenh_RO.Text = CyberVoucher.V_FormatSo_Ro(AppConn, Sysvar, M_Ma_Ct, "S", M_Mode, _Ngay_Ct, TxtLenh_RO.Text, M_ma_TTCP, M_Ma_Dvcs, M_User_Name, CyberSmlib)
     End Sub
     Private Sub V_LocRo(ByVal sender As System.Object, ByVal e As System.EventArgs)
-        If CbbMa_TT.SelectedValue = "W" Then
-            MsgBox("Bạn phải nhập số xác nhận bảo hành")
-            Exit Sub
-        End If
         V_LoadDatabase("2")
         If dtMasterRo.Rows.Count = 0 Then
 
